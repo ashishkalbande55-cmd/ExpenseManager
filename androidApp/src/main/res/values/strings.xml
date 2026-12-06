@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ExpenseManager</string>
+    <string name="total_balance">TOTAL BALANCE</string>
+    <string name="income">Income</string>
+    <string name="expenses">Expenses</string>
+    <string name="add_expense">Add Expenses</string>
+</resources>
